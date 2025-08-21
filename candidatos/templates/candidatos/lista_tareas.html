@@ -1,0 +1,8 @@
+<h1>Lista de Tareas</h1>
+<ul>
+    {% for tarea in tareas %}
+        <li>
+            {{ tarea.titulo }} - {{ tarea.fecha_vencimiento }}
+        </li>
+    {% endfor %}
+</ul>

@@ -1,0 +1,17 @@
+# Ignorar la carpeta del entorno virtual
+venv/
+.venv/
+
+# Ignorar archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Ignorar archivos de base de datos de SQLite
+db.sqlite3
+
+# Ignorar archivos de configuración sensibles
+*.env
+.env
+
+# Ignorar la carpeta de archivos subidos
+media/
